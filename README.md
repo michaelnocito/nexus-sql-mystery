@@ -251,12 +251,6 @@ If this project helped you learn something, the best thing you can do is
 [star the repo](https://github.com/michaelnocito/nexus-sql-mystery)
 — it helps other learners find it.
 
-If you'd like to support the work, a coffee is always appreciated but never expected.
-
-<a href="https://buymeacoffee.com/michaelnocito" target="_blank">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
-</a>
-
 ---
 
 Built with SQL, coffee, and a healthy suspicion of shell companies. | Maintained by [Michael Nocito](https://github.com/michaelnocito)
